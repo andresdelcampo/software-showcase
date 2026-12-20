@@ -216,6 +216,7 @@ footer { padding-block: 1.8rem; }
 .gallery { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
 .gallery > p { margin: .8rem 0 1.5rem; max-width: 48rem; }
 .gallery-wide { margin-bottom: clamp(1rem, 2.5vw, 2.25rem); }
+.pair + .gallery-wide { margin-top: clamp(1rem, 2.5vw, 2.25rem); }
 .finalists-preview { display: block; aspect-ratio: 1001 / 1410; overflow: hidden; }
 .press-links { margin-top: 1rem; }
 .interview { margin-bottom: clamp(1.5rem, 4vw, 3rem); }
